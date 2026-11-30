@@ -1,0 +1,52 @@
+{
+    "RocketTrajectoryDrawConfig": {
+        "CoastColor": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 1.0,
+            "w": 1.0
+        },
+        "PostBurnColor": {
+            "x": 0.5333333611488342,
+            "y": 1.0,
+            "z": 0.2666666805744171,
+            "w": 1.0
+        },
+        "BurnVectorColor": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 0.0,
+            "w": 1.0
+        },
+        "PeriapsisColor": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0,
+            "w": 1.0
+        },
+        "ApoapsisColor": {
+            "x": 1.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+        },
+        "NodeCircleColor": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0,
+            "w": 1.0
+        },
+        "BurnStartCircleColor": {
+            "x": 1.0,
+            "y": 0.550000011920929,
+            "z": 0.15000000596046449,
+            "w": 1.0
+        },
+        "SampleCount": 128,
+        "HyperbolaTimeCap": 600.0,
+        "BurnVectorScale": 1.0,
+        "MarkerSize": 10.0,
+        "NodeCircleRadiusFraction": 0.015000000596046448,
+        "BurnStartCircleRadiusFraction": 0.00800000037997961
+    }
+}

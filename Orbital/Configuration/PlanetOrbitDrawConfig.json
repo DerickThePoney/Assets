@@ -1,0 +1,11 @@
+{
+    "PlanetOrbitDrawConfig": {
+        "RingColor": {
+            "x": 1.0,
+            "y": 0.800000011920929,
+            "z": 0.4000000059604645,
+            "w": 1.0
+        },
+        "SampleCount": 64
+    }
+}
