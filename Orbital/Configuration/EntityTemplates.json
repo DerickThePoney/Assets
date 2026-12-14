@@ -377,6 +377,7 @@
                                                 "RocketPartRecipes": [
                                                     {
                                                         "EntityTemplateName": "RocketBody",
+                                                        "ParentIndex": -1,
                                                         "JointType": 0,
                                                         "BallConfig": {
                                                             "Common": {
@@ -434,6 +435,7 @@
                                                     },
                                                     {
                                                         "EntityTemplateName": "RocketNozzle",
+                                                        "ParentIndex": 0,
                                                         "JointType": 1,
                                                         "BallConfig": {
                                                             "Common": {
@@ -491,6 +493,7 @@
                                                     },
                                                     {
                                                         "EntityTemplateName": "RocketBoosterBody",
+                                                        "ParentIndex": 0,
                                                         "JointType": 2,
                                                         "BallConfig": {
                                                             "Common": {
@@ -548,6 +551,7 @@
                                                     },
                                                     {
                                                         "EntityTemplateName": "RocketBoosterNozzle",
+                                                        "ParentIndex": 2,
                                                         "JointType": 1,
                                                         "BallConfig": {
                                                             "Common": {
@@ -602,6 +606,22 @@
                                                         "SeparationSpeed": 2.0,
                                                         "Role": 2,
                                                         "FuelTankIndex": 2
+                                                    }
+                                                ],
+                                                "StagingGroups": [
+                                                    {
+                                                        "EnginesToActivate": [
+                                                            3
+                                                        ],
+                                                        "PartsToDecouple": []
+                                                    },
+                                                    {
+                                                        "EnginesToActivate": [
+                                                            1
+                                                        ],
+                                                        "PartsToDecouple": [
+                                                            2
+                                                        ]
                                                     }
                                                 ]
                                             },
