@@ -125,19 +125,20 @@
             },
             {
                 "polymorphic_id": 2147483650,
-                "polymorphic_name": "ECSEngine::SpawnEntitySceneAction",
+                "polymorphic_name": "ECSEngine::CreatePlayerControlledRocketSceneAction",
                 "ptr_wrapper": {
                     "id": 2147483654,
                     "data": {
                         "value0": {
                             "value0": {
-                                "Name": "RocketSpawn",
+                                "Name": "PlayerControlledRocketSpawn",
                                 "Started": false,
                                 "Finished": false
                             },
                             "SceneItemID": 1
                         },
-                        "EntityTemplateName": "Rocket"
+                        "RocketTemplateName": "Rocket",
+                        "PlayerTemplateName": "PlayerControlledRocket"
                     }
                 }
             },
@@ -161,7 +162,8 @@
                 }
             },
             {
-                "polymorphic_id": 2,
+                "polymorphic_id": 2147483652,
+                "polymorphic_name": "ECSEngine::SpawnEntitySceneAction",
                 "ptr_wrapper": {
                     "id": 2147483656,
                     "data": {
