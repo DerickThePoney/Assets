@@ -1,0 +1,371 @@
+{
+    "value0": {
+        "RocketPartRecipes": [
+            {
+                "EntityTemplateName": "RocketBody",
+                "ParentIndex": -1,
+                "JointType": 0,
+                "BallConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    "EnableConeLimit": false,
+                    "ConeAxisALocal": {
+                        "x": 0.0,
+                        "y": 1.0,
+                        "z": 0.0
+                    },
+                    "MaxConeAngle": 1.5707963705062867,
+                    "EnableMotor": false,
+                    "MotorVelocityLocal": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MaxMotorTorque": 0.0,
+                    "UseTargetOrientation": false,
+                    "TargetEulerAngles": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MotorStiffness": 0.0
+                },
+                "WeldConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                },
+                "bDecoupler": false,
+                "SeparationSpeed": 2.0,
+                "Role": 1,
+                "FuelTankIndex": -1
+            },
+            {
+                "EntityTemplateName": "RocketNozzle",
+                "ParentIndex": 0,
+                "JointType": 1,
+                "BallConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": -0.699999988079071,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    "EnableConeLimit": true,
+                    "ConeAxisALocal": {
+                        "x": 0.0,
+                        "y": 1.0,
+                        "z": 0.0
+                    },
+                    "MaxConeAngle": 0.01745329238474369,
+                    "EnableMotor": true,
+                    "MotorVelocityLocal": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MaxMotorTorque": 500.0,
+                    "UseTargetOrientation": true,
+                    "TargetEulerAngles": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MotorStiffness": 15.0
+                },
+                "WeldConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                },
+                "bDecoupler": false,
+                "SeparationSpeed": 2.0,
+                "Role": 2,
+                "FuelTankIndex": 0
+            },
+            {
+                "EntityTemplateName": "RocketBoosterBody",
+                "ParentIndex": 0,
+                "JointType": 2,
+                "BallConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    "EnableConeLimit": false,
+                    "ConeAxisALocal": {
+                        "x": 0.0,
+                        "y": 1.0,
+                        "z": 0.0
+                    },
+                    "MaxConeAngle": 1.5707963705062867,
+                    "EnableMotor": false,
+                    "MotorVelocityLocal": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MaxMotorTorque": 0.0,
+                    "UseTargetOrientation": false,
+                    "TargetEulerAngles": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MotorStiffness": 0.0
+                },
+                "WeldConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.6000000238418579,
+                            "y": 4.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": -0.5,
+                            "y": 4.0,
+                            "z": 0.0
+                        }
+                    }
+                },
+                "bDecoupler": true,
+                "SeparationSpeed": 2.0,
+                "Role": 1,
+                "FuelTankIndex": -1
+            },
+            {
+                "EntityTemplateName": "RocketBoosterOnOffNozzle",
+                "ParentIndex": 2,
+                "JointType": 1,
+                "BallConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": -0.699999988079071,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    "EnableConeLimit": true,
+                    "ConeAxisALocal": {
+                        "x": 0.0,
+                        "y": 1.0,
+                        "z": 0.0
+                    },
+                    "MaxConeAngle": 0.06981316953897476,
+                    "EnableMotor": true,
+                    "MotorVelocityLocal": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MaxMotorTorque": 500.0,
+                    "UseTargetOrientation": true,
+                    "TargetEulerAngles": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MotorStiffness": 15.0
+                },
+                "WeldConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                },
+                "bDecoupler": false,
+                "SeparationSpeed": 2.0,
+                "Role": 2,
+                "FuelTankIndex": 2
+            },
+            {
+                "EntityTemplateName": "RocketBoosterBody",
+                "ParentIndex": 0,
+                "JointType": 2,
+                "BallConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    "EnableConeLimit": false,
+                    "ConeAxisALocal": {
+                        "x": 0.0,
+                        "y": 1.0,
+                        "z": 0.0
+                    },
+                    "MaxConeAngle": 1.5707963705062867,
+                    "EnableMotor": false,
+                    "MotorVelocityLocal": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MaxMotorTorque": 0.0,
+                    "UseTargetOrientation": false,
+                    "TargetEulerAngles": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MotorStiffness": 0.0
+                },
+                "WeldConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": -0.6000000238418579,
+                            "y": 4.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.5,
+                            "y": 4.0,
+                            "z": 0.0
+                        }
+                    }
+                },
+                "bDecoupler": true,
+                "SeparationSpeed": 2.0,
+                "Role": 1,
+                "FuelTankIndex": -1
+            },
+            {
+                "EntityTemplateName": "RocketBoosterOnOffNozzle",
+                "ParentIndex": 4,
+                "JointType": 1,
+                "BallConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": -0.699999988079071,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    },
+                    "EnableConeLimit": true,
+                    "ConeAxisALocal": {
+                        "x": 0.0,
+                        "y": 1.0,
+                        "z": 0.0
+                    },
+                    "MaxConeAngle": 0.06981316953897476,
+                    "EnableMotor": true,
+                    "MotorVelocityLocal": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MaxMotorTorque": 500.0,
+                    "UseTargetOrientation": true,
+                    "TargetEulerAngles": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    },
+                    "MotorStiffness": 15.0
+                },
+                "WeldConfig": {
+                    "Common": {
+                        "AnchorALocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        },
+                        "AnchorBLocal": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0
+                        }
+                    }
+                },
+                "bDecoupler": false,
+                "SeparationSpeed": 2.0,
+                "Role": 2,
+                "FuelTankIndex": 4
+            }
+        ],
+        "StagingGroups": [
+            {
+                "EnginesToActivate": [
+                    1,
+                    3,
+                    5
+                ],
+                "PartsToDecouple": []
+            },
+            {
+                "EnginesToActivate": [],
+                "PartsToDecouple": [
+                    2,
+                    4
+                ]
+            }
+        ]
+    }
+}
