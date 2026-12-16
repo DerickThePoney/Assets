@@ -353,7 +353,7 @@
                                     "ptr_wrapper": {
                                         "valid": 1,
                                         "data": {
-                                            "RecipeName": "basictwostagerocket"
+                                            "RecipeName": "basicboosterrocket"
                                         }
                                     }
                                 }
@@ -1239,6 +1239,111 @@
                                         "valid": 1,
                                         "data": {
                                             "BubbleRadius": 2000.0
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "ptr_wrapper": {
+                    "id": 2147483663,
+                    "data": {
+                        "Name": "RocketBoosterOnOffNozzle",
+                        "World": 0,
+                        "Key": {
+                            "value0": {
+                                "BitSetMemSize": 1,
+                                "value0": 67174407
+                            }
+                        },
+                        "ModuleTemplatesList": [
+                            {
+                                "key": 0,
+                                "value": {
+                                    "polymorphic_id": 1,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {}
+                                    }
+                                }
+                            },
+                            {
+                                "key": 1,
+                                "value": {
+                                    "polymorphic_id": 2,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {}
+                                    }
+                                }
+                            },
+                            {
+                                "key": 2,
+                                "value": {
+                                    "polymorphic_id": 4,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "GFXRepresentationDescriptorName": "RocketNozzle",
+                                            "IsSelectable": false
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "key": 16,
+                                "value": {
+                                    "polymorphic_id": 11,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "MaxThrust": 180.0,
+                                            "ISP": 300.0,
+                                            "OffOnBoosters": true
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "key": 26,
+                                "value": {
+                                    "polymorphic_id": 5,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "BodyConfig": {
+                                                "ApplyGravity": false,
+                                                "AutoComputeMass": false,
+                                                "Mass": 1.0,
+                                                "Density": 1.0,
+                                                "Shapes": [
+                                                    {
+                                                        "ShapeType": 1,
+                                                        "Center": {
+                                                            "x": 0.0,
+                                                            "y": -0.20000000298023225,
+                                                            "z": 0.0
+                                                        },
+                                                        "ShapeData": {
+                                                            "Data": {
+                                                                "x": 0.20000000298023225,
+                                                                "y": 0.20000000298023225,
+                                                                "z": 0.20000000298023225
+                                                            }
+                                                        }
+                                                    }
+                                                ],
+                                                "LinearDamping": 0.0,
+                                                "AngularDamping": 0.0,
+                                                "Moveability": 2,
+                                                "Restitution": 0.20000000298023225,
+                                                "Friction": 0.4000000059604645,
+                                                "CollisionPreset": "PhysicsBodyCollisions",
+                                                "GenerateContactEvents": false
+                                            }
                                         }
                                     }
                                 }
