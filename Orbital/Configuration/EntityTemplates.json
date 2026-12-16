@@ -99,6 +99,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "BasicCube",
+                                            "MaxRenderDistance": -1.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -191,6 +192,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "FloorCube",
+                                            "MaxRenderDistance": -1.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -282,6 +284,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "BasicCube",
+                                            "MaxRenderDistance": -1.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -425,6 +428,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketBody",
+                                            "MaxRenderDistance": 1000.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -548,6 +552,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketNozzle",
+                                            "MaxRenderDistance": 1000.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -654,6 +659,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketBody",
+                                            "MaxRenderDistance": 1000.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -775,6 +781,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketNozzle",
+                                            "MaxRenderDistance": 1000.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -880,6 +887,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "Planet",
+                                            "MaxRenderDistance": -1.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -1064,6 +1072,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "Moon",
+                                            "MaxRenderDistance": -1.0,
                                             "IsSelectable": false
                                         }
                                     }
@@ -1288,6 +1297,7 @@
                                         "valid": 1,
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketNozzle",
+                                            "MaxRenderDistance": 1000.0,
                                             "IsSelectable": false
                                         }
                                     }
