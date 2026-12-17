@@ -15,7 +15,7 @@
                     "ptr_wrapper": {
                         "id": 2147483649,
                         "data": {
-                            "Name": "PlanetBase",
+                            "Name": "SolarSystemBase",
                             "Id": 0,
                             "Position": {
                                 "x": 0.0,
@@ -41,7 +41,7 @@
                             "Name": "RocketBase",
                             "Id": 1,
                             "Position": {
-                                "x": 1020.0,
+                                "x": 81050.0,
                                 "y": 0.0,
                                 "z": 0.0
                             },
@@ -64,7 +64,7 @@
                             "Name": "RocketCamera",
                             "Id": 2,
                             "Position": {
-                                "x": 1025.0,
+                                "x": 81025.0,
                                 "y": 0.0,
                                 "z": -20.0
                             },
@@ -119,7 +119,7 @@
                         "CameraName": "GameplayCamera",
                         "Fov": 1.0471975803375245,
                         "NearPlane": 0.10000000149011612,
-                        "FarPlane": 100000.0
+                        "FarPlane": 150000.0
                     }
                 }
             },
@@ -156,6 +156,7 @@
                             },
                             "SceneItemID": 0
                         },
+                        "SunTemplateName": "Sun",
                         "PlanetTemplateName": "Planet",
                         "MoonTemplateName": "Moon"
                     }

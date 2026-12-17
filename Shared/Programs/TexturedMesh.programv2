@@ -48,7 +48,7 @@
             "NbColorChannels": 0,
             "HasUVs": true,
             "NbUVs": 1,
-            "HasNormals": false,
+            "HasNormals": true,
             "HasTangents": false,
             "HasBinormals": false,
             "HasBones": false

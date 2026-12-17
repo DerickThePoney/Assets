@@ -855,7 +855,7 @@
                         "Key": {
                             "value0": {
                                 "BitSetMemSize": 1,
-                                "value0": 77611015
+                                "value0": 77873159
                             }
                         },
                         "ModuleTemplatesList": [
@@ -908,9 +908,23 @@
                                 }
                             },
                             {
-                                "key": 21,
+                                "key": 18,
                                 "value": {
                                     "polymorphic_id": 2147483661,
+                                    "polymorphic_name": "ECSEngine::OrbitalPathFollowerModuleTemplate",
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "OrbitRadius": 80000.0,
+                                            "OrbitPhase": 0.0
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "key": 21,
+                                "value": {
+                                    "polymorphic_id": 2147483662,
                                     "polymorphic_name": "ECSEngine::PlanetAtmosphereModuleTemplate",
                                     "ptr_wrapper": {
                                         "valid": 1,
@@ -925,7 +939,7 @@
                             {
                                 "key": 23,
                                 "value": {
-                                    "polymorphic_id": 2147483662,
+                                    "polymorphic_id": 2147483663,
                                     "polymorphic_name": "ECSEngine::PlanetaryBodySampledDataModuleTemplate",
                                     "ptr_wrapper": {
                                         "valid": 1,
@@ -964,7 +978,7 @@
                                                 ],
                                                 "LinearDamping": 0.10000000149011612,
                                                 "AngularDamping": 0.009999999776482582,
-                                                "Moveability": 0,
+                                                "Moveability": 1,
                                                 "Restitution": 0.20000000298023225,
                                                 "Friction": 0.4000000059604645,
                                                 "CollisionPreset": "StaticCollisions",
@@ -1014,7 +1028,7 @@
                             {
                                 "key": 15,
                                 "value": {
-                                    "polymorphic_id": 2147483663,
+                                    "polymorphic_id": 2147483664,
                                     "polymorphic_name": "ECSEngine::RocketCameraMoverModuleTemplate",
                                     "ptr_wrapper": {
                                         "valid": 1,
@@ -1094,8 +1108,7 @@
                             {
                                 "key": 18,
                                 "value": {
-                                    "polymorphic_id": 2147483664,
-                                    "polymorphic_name": "ECSEngine::OrbitalPathFollowerModuleTemplate",
+                                    "polymorphic_id": 13,
                                     "ptr_wrapper": {
                                         "valid": 1,
                                         "data": {
@@ -1108,7 +1121,7 @@
                             {
                                 "key": 23,
                                 "value": {
-                                    "polymorphic_id": 14,
+                                    "polymorphic_id": 15,
                                     "ptr_wrapper": {
                                         "valid": 1,
                                         "data": {}
@@ -1354,6 +1367,147 @@
                                                 "CollisionPreset": "PhysicsBodyCollisions",
                                                 "GenerateContactEvents": false
                                             }
+                                        }
+                                    }
+                                }
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "ptr_wrapper": {
+                    "id": 2147483664,
+                    "data": {
+                        "Name": "Sun",
+                        "World": 0,
+                        "Key": {
+                            "value0": {
+                                "BitSetMemSize": 1,
+                                "value0": 612384775
+                            }
+                        },
+                        "ModuleTemplatesList": [
+                            {
+                                "key": 0,
+                                "value": {
+                                    "polymorphic_id": 1,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {}
+                                    }
+                                }
+                            },
+                            {
+                                "key": 1,
+                                "value": {
+                                    "polymorphic_id": 2,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {}
+                                    }
+                                }
+                            },
+                            {
+                                "key": 2,
+                                "value": {
+                                    "polymorphic_id": 4,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "GFXRepresentationDescriptorName": "Sun",
+                                            "MaxRenderDistance": -1.0,
+                                            "IsSelectable": false
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "key": 14,
+                                "value": {
+                                    "polymorphic_id": 12,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "PlanetRadius": 2000.0,
+                                            "SurfaceGravity": 12.5
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "key": 23,
+                                "value": {
+                                    "polymorphic_id": 15,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {}
+                                    }
+                                }
+                            },
+                            {
+                                "key": 26,
+                                "value": {
+                                    "polymorphic_id": 5,
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "BodyConfig": {
+                                                "ApplyGravity": false,
+                                                "AutoComputeMass": true,
+                                                "Mass": 0.0,
+                                                "Density": 1.0,
+                                                "Shapes": [
+                                                    {
+                                                        "ShapeType": 2,
+                                                        "Center": {
+                                                            "x": 0.0,
+                                                            "y": 0.0,
+                                                            "z": 0.0
+                                                        },
+                                                        "ShapeData": {
+                                                            "Data": {
+                                                                "x": 2000.0,
+                                                                "y": 0.0,
+                                                                "z": 0.0
+                                                            }
+                                                        }
+                                                    }
+                                                ],
+                                                "LinearDamping": 0.10000000149011612,
+                                                "AngularDamping": 0.009999999776482582,
+                                                "Moveability": 0,
+                                                "Restitution": 0.20000000298023225,
+                                                "Friction": 0.4000000059604645,
+                                                "CollisionPreset": "StaticCollisions",
+                                                "GenerateContactEvents": false
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "key": 29,
+                                "value": {
+                                    "polymorphic_id": 2147483668,
+                                    "polymorphic_name": "ECSEngine::SunLightModuleTemplate",
+                                    "ptr_wrapper": {
+                                        "valid": 1,
+                                        "data": {
+                                            "LightColor": {
+                                                "x": 1.0,
+                                                "y": 0.9700000286102295,
+                                                "z": 0.8999999761581421,
+                                                "w": 1.0
+                                            },
+                                            "AmbientColor": {
+                                                "x": 0.11999999731779099,
+                                                "y": 0.14000000059604646,
+                                                "z": 0.18000000715255738,
+                                                "w": 1.0
+                                            },
+                                            "Intensity": 0.8500000238418579,
+                                            "CastShadows": true
                                         }
                                     }
                                 }
