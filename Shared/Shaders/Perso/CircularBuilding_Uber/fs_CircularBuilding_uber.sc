@@ -13,7 +13,7 @@ $input v_color0
 void main()
 {
     #ifndef FLATCOLOR
-    gl_FragColor = computeLightedColor(normalize(v_normal), v_color0);
+    gl_FragColor = computeNoSunLightedColor(normalize(v_normal), v_color0);
     #else
     gl_FragColor = v_color0;
     #endif

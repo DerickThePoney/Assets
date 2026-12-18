@@ -19,5 +19,5 @@ void main()
 	vec3 normal;
 	normal.xy = texture2D(s_terrainNormalMap, uvToUseForSampling).xy * 2.0 - 1.0;
 	normal.z = sqrt(1.0 - dot(normal.xy, normal.xy) );
-	gl_FragColor = computeLightedColor(normalize(normal), vec4(0,1,0,1));
+	gl_FragColor = computeNoSunLightedColor(normalize(normal), vec4(0,1,0,1));
 }

@@ -7,5 +7,5 @@ SAMPLER2D(s_diffuseColor,  0);
 
 void main()
 {
-    gl_FragColor = computeLightedColor(normalize(v_normal), texture2D(s_diffuseColor, v_uv0));
+    gl_FragColor = computeNoSunLightedColor(normalize(v_normal), texture2D(s_diffuseColor, v_uv0));
 }
