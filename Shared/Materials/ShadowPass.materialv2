@@ -1,0 +1,7 @@
+{
+    "value0": {
+        "Filename": "Materials/ShadowPass.materialv2",
+        "MultipassProgramDescriptorFilename": "programs\\shadowpass.programv2",
+        "TexturesInputDescriptors": []
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "value0": {
+        "Filename": "Programs/ShadowPass.programv2",
+        "RenderPassToShaderMap": [
+            {
+                "key": "SUN_SHADOW_PASS",
+                "value": {
+                    "value0": "shaders\\perso\\shadowpass\\vs_shadowpass.sc",
+                    "value1": "shaders\\perso\\shadowpass\\fs_shadowpass.sc"
+                }
+            }
+        ],
+        "DefaultView": "SUN_SHADOW_PASS",
+        "UniformsAndTypes": [],
+        "LayoutDescription": {
+            "HasPositions": true,
+            "HasColors": false,
+            "NbColorChannels": 0,
+            "HasUVs": false,
+            "NbUVs": 0,
+            "HasNormals": false,
+            "HasTangents": false,
+            "HasBinormals": false,
+            "HasBones": false
+        },
+        "IsInstanced": false
+    }
+}
