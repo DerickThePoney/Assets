@@ -100,6 +100,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "BasicCube",
                                             "MaxRenderDistance": -1.0,
+                                            "CastShadows": false,
                                             "IsSelectable": false
                                         }
                                     }
@@ -193,6 +194,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "FloorCube",
                                             "MaxRenderDistance": -1.0,
+                                            "CastShadows": false,
                                             "IsSelectable": false
                                         }
                                     }
@@ -285,6 +287,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "BasicCube",
                                             "MaxRenderDistance": -1.0,
+                                            "CastShadows": false,
                                             "IsSelectable": false
                                         }
                                     }
@@ -429,6 +432,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketBody",
                                             "MaxRenderDistance": 1000.0,
+                                            "CastShadows": true,
                                             "IsSelectable": false
                                         }
                                     }
@@ -553,6 +557,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketNozzle",
                                             "MaxRenderDistance": 1000.0,
+                                            "CastShadows": true,
                                             "IsSelectable": false
                                         }
                                     }
@@ -660,6 +665,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketBody",
                                             "MaxRenderDistance": 1000.0,
+                                            "CastShadows": true,
                                             "IsSelectable": false
                                         }
                                     }
@@ -782,6 +788,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketNozzle",
                                             "MaxRenderDistance": 1000.0,
+                                            "CastShadows": true,
                                             "IsSelectable": false
                                         }
                                     }
@@ -888,6 +895,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "Planet",
                                             "MaxRenderDistance": -1.0,
+                                            "CastShadows": false,
                                             "IsSelectable": false
                                         }
                                     }
@@ -1087,6 +1095,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "Moon",
                                             "MaxRenderDistance": -1.0,
+                                            "CastShadows": false,
                                             "IsSelectable": false
                                         }
                                     }
@@ -1311,6 +1320,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "RocketNozzle",
                                             "MaxRenderDistance": 1000.0,
+                                            "CastShadows": true,
                                             "IsSelectable": false
                                         }
                                     }
@@ -1417,6 +1427,7 @@
                                         "data": {
                                             "GFXRepresentationDescriptorName": "Sun",
                                             "MaxRenderDistance": -1.0,
+                                            "CastShadows": false,
                                             "IsSelectable": false
                                         }
                                     }
@@ -1507,7 +1518,9 @@
                                                 "w": 1.0
                                             },
                                             "Intensity": 0.8500000238418579,
-                                            "CastShadows": true
+                                            "CastShadows": true,
+                                            "ShadowSliceDistance": 60.0,
+                                            "ShadowBoxSize": 120.0
                                         }
                                     }
                                 }
