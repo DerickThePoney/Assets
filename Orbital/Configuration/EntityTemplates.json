@@ -1519,7 +1519,7 @@
                                             },
                                             "Intensity": 0.8500000238418579,
                                             "CastShadows": true,
-                                            "ShadowSliceDistance": 60.0,
+                                            "ShadowSliceDistance": 120.0,
                                             "ShadowBoxSize": 120.0
                                         }
                                     }
